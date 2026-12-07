@@ -16,6 +16,13 @@
   <img src="https://img.shields.io/badge/Licencia-MIT-1f883d?style=for-the-badge" alt="Licencia MIT" />
 </p>
 
+<p align="center">
+  <img width="860" height="421" alt="Captura de la web portafolio" src="https://github.com/user-attachments/assets/6b7ff26a-413d-4c5e-a7de-650342cc27c9" />
+</p>
+<p align="center">
+  <em>Imagen ilustrativa de la web portafolio (modo claro).</em>
+</p>
+
 ---
 
 ## 📖 ¿De qué trata?
@@ -104,17 +111,17 @@ Mario-Si3ri/
 │   │   ├── conversor.png              # Conversor de Monedas
 │   │   ├── bancario.png               # Sistema Bancario
 │   │   ├── libreria.png               # Proyecto de Librería
-│   │   └── ...                         # Fondos, iconos y certificados
+│   │   └── ...                        # Fondos, iconos y certificados
 │   └── documents/cv/
 │       └── CV_Mario_Sierra_Neri_EN.pdf # CV descargable
 ├── src/
 │   ├── css/
-│   │   └── styleinicio.css             # Estilos globales y responsive
+│   │   └── styleinicio.css            # Estilos globales y responsive
 │   └── js/
-│       └── scriptinicio.js              # Interactividad del portafolio
-├── .hintrc                              # Configuración de Webhint
-├── LICENSE                              # Licencia MIT
-└── README.md                            # Documentación del proyecto
+│       └── scriptinicio.js            # Interactividad del portafolio
+├── .hintrc                            # Configuración de Webhint
+├── LICENSE                            # Licencia MIT
+└── README.md                          # Documentación del proyecto
 ```
 
 ## 🔄 Funcionamiento
@@ -239,8 +246,6 @@ Antes de publicar cambios, comprueba:
 
 ## 🔮 Mejoras futuras
 
-- Migrar la galería desde tablas HTML a tarjetas semánticas con CSS Grid o Flexbox.
-- Separar proyectos y certificados en una estructura de datos reutilizable.
 - Añadir filtros por tecnología o categoría.
 - Mejorar la navegación por teclado y los estados de foco.
 - Incorporar soporte multilingüe español/inglés.
