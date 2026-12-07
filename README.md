@@ -20,7 +20,7 @@
   <img width="860" height="421" alt="Captura de la web portafolio" src="https://github.com/user-attachments/assets/6b7ff26a-413d-4c5e-a7de-650342cc27c9" />
 </p>
 <p align="center">
-  <em>Imagen ilustrativa de la web portafolio (modo claro).</em>
+  <em>Imagen ilustrativa del inicio de la web portafolio (tema claro).</em>
 </p>
 
 ---
